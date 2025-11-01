@@ -61,7 +61,7 @@ export default function Home() {
     <div className="flex min-h-screen flex-col items-center justify-center bg-gray-900 text-white font-sans">
       <main className="flex flex-col items-center justify-center w-full flex-1 px-4 sm:px-20 text-center">
         <div className="flex flex-col items-center gap-6">
-        <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="text-red-500"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><line x1="10" y1="9" x2="8" y2="9"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="text-red-500"><rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18"/><line x1="7" y1="2" x2="7" y2="22"/><line x1="17" y1="2" x2="17" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/><line x1="2" y1="7" x2="7" y2="7"/><line x1="2" y1="17" x2="7" y2="17"/><line x1="17" y1="7" x2="22" y2="7"/><line x1="17" y1="17" x2="22" y2="17"/></svg>
           <h1 className="text-5xl font-bold tracking-tight">
             What to Watch?
           </h1>
@@ -92,18 +92,15 @@ export default function Home() {
           </button>
         </div>
         {suggestedMovie && (
-          <div className="mt-12 flex flex-col items-center gap-4 text-center">
+          <div className="mt-12 flex flex-col items-center gap-4 text-center px-4 sm:px-20">
             <h2 className="text-4xl font-bold text-white">
               {suggestedMovie.name}
             </h2>
-            <p className="text-lg text-gray-400">
-              Rating: {suggestedMovie.rating}
-            </p>
-            <p className="text-lg text-gray-400">
-              Length: {suggestedMovie.run_time}
-            </p>
-            <p className="text-xl italic text-gray-500 w-1/2 mx-auto text-center">
+            <p className="text-xl italic text-gray-500">
               {suggestedMovie.tagline}
+            </p>
+            <p className="text-lg text-gray-400">
+              Rating: {suggestedMovie.rating} | Length: {suggestedMovie.run_time}
             </p>
             <p className="text-lg text-gray-400">
               {suggestedMovie.genre} - {suggestedMovie.year}
