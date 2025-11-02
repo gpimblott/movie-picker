@@ -24,3 +24,7 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.grid-cols-auto-fit-100 {
+  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+}
